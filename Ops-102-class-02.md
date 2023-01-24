@@ -1,3 +1,5 @@
+
+
 Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
 I sit used for gaming or general use. Under normal circumstance you will need 6 cores. If gaming, you may want to add more RAM. 
 
