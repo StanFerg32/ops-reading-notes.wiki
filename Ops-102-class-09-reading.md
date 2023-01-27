@@ -1,6 +1,6 @@
 # Reading 9 
 
-[Command Prompt: What It Is and How to Use It] (https://www.lifewire.com/command-prompt-2625840)
+[Command Prompt: What It Is and How to Use It](https://www.lifewire.com/command-prompt-2625840)
 
 A command prompt is the input field in a text-based user interface screen for an operating system (OS) or program. The prompt is designed to elicit an action. The command prompt consists of a brief text string followed by a blinking cursor, which is where the user types command prompt commands.
 
@@ -8,22 +8,22 @@ A command prompt is the input field in a text-based user interface screen for an
 ## How do I access the Command Prompt?
 
 Select the Start button.
-Type cmd
+Type cmd .
 Select Command Prompt from the list.
 
 ## What are some of the most commonly used commands?
 
-1. Prompt Command 
-2. Title Command  
-3. Color Command  
-4. Opening CMD Shortcut 
-5. Hide Folders
+1. ASSOC
+2. FC
+3. IPCONFIG
+4. NETSTAT
+5. PING
 
 ## What is Windows Power Shell?
 
-Automate redundant tasks.
-Manage IT environments at scale.
-Access hard-to-find user information.
+Automate redundant tasks
+Manage IT environments at scale
+Access hard-to-find user information
 
 ## What is Windows Terminal?
 
